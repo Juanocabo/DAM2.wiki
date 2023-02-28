@@ -1,0 +1,1 @@
+### Requisitos hardware y software
