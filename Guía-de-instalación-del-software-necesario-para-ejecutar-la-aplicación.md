@@ -1,0 +1,1 @@
+###Guía de instalación del software necesario para ejecutar la aplicación
