@@ -1,5 +1,7 @@
 ### Descripción de los menús
 
+
+
 ![image](https://user-images.githubusercontent.com/73192428/222203821-74defe8e-57d9-43f1-a53b-60482f4bec3e.png)
  Menú de la Mazmorra de Juan
 
@@ -14,6 +16,8 @@ En el menú tendremos dos opciones:
  Ventana emergente de ayuda
 
 ### Descripción de cómo comenzar y terminar el juego en cualquier momento
+
+
 
 Para empezar a jugar lo que se deberá hacer es pulsar el botón que dice jugar en la parte derecha de la ventana para mas tarde elegir la sala.
 
