@@ -13,5 +13,4 @@ En la zona 2 nos encontraremos primeramente de arriba a abajo, un cuadro de text
 lo siguiente será un cuadro de texto que explicara la información mas concreta de la sala ( si la respuesta es valida o no , los daños, etc. ),
 
  por ultimo nos encontraremos dos botones en los que pone jugar y salir, como su nombre indica el primero servirá para, al principio, empezar a jugar, y en algunas salas para avanzar, atacar, responder..., el otro botón que pone salir servirá para poder salir en cualquier momento de la sala en la que nos encontramos,
-
  pero para salir deberemos acudir al menú de arriba a la izquierda en el que nos arrojará dos opciones: salir ( cierra la aplicación ), y ayuda ( mensaje de ayuda al usuario ).
