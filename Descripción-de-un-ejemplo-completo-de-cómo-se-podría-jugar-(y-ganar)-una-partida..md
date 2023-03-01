@@ -11,3 +11,9 @@ Después de haber pulsado jugar nos mostrara de esta manera en la sala en la que
 ![image](https://user-images.githubusercontent.com/73192428/222208205-10d0b586-b880-4632-abc1-5b30db4d5642.png)
 
 Para continuar pulsaremos en el botón de la sala a la que queramos ir :
+
+![image](https://user-images.githubusercontent.com/73192428/222209236-006de96c-21df-46a3-a2f9-af170cc3d78d.png)
+
+Una vez hayamos completado todas las salas y salgamos a la sala Central la pantalla aparecerá así:
+
+![image](https://user-images.githubusercontent.com/73192428/222210286-78f9a898-a065-42eb-aa01-a34dfe934130.png)
