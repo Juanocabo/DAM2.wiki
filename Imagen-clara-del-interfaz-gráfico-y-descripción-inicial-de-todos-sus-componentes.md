@@ -1,4 +1,4 @@
-### Imagen clara del interfaz gráfico y descripción inicial de todos sus componentes
+### Interfaz de la mazmorra
 
 ![image](https://user-images.githubusercontent.com/73192428/222200051-a0a95d21-f65b-45c4-a677-5163b6b3cb12.png)
 
