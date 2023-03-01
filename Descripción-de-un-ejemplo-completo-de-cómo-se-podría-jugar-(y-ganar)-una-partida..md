@@ -13,8 +13,8 @@ Para continuar pulsaremos en el botón de la sala a la que queramos ir :
 
 ![image](https://user-images.githubusercontent.com/73192428/222209236-006de96c-21df-46a3-a2f9-af170cc3d78d.png)
 
-Dentro de cada sala nos encontraremos con diferentes pruebas o retos que van desde oportunidades aleatorias o preguntas y acertijos.
+Dentro de cada sala nos encontraremos con diferentes pruebas o retos que van desde juegos de azar o preguntas y acertijos.
 
-Una vez hayamos completado todas las salas y salgamos a la sala Central la pantalla aparecerá así:
+Una vez hayamos completado todas las salas y salgamos a la sala Central la pantalla aparecerá así ( resaltado en morado ) :
 
 ![image](https://user-images.githubusercontent.com/73192428/222210286-78f9a898-a065-42eb-aa01-a34dfe934130.png)
