@@ -19,6 +19,8 @@ Ventana emergente de ayuda
 
 Para empezar a jugar lo que se deberá hacer es pulsar el botón que dice jugar en la parte derecha de la ventana para mas tarde elegir la sala.
 
+Y para terminarlo ser hará en el menú de la ventana ya explicado anteriormente
+
 
 ![image](https://user-images.githubusercontent.com/73192428/222205336-dd1e6d71-a84e-4634-83af-1535a29fa9ed.png)Boton de jugar
 
