@@ -1,5 +1,3 @@
-## Descripción de los menús, descripción de cómo comenzar y terminar el juego en cualquier momento
-
 ### Descripción de los menús
 
 ![image](https://user-images.githubusercontent.com/73192428/222203821-74defe8e-57d9-43f1-a53b-60482f4bec3e.png)
