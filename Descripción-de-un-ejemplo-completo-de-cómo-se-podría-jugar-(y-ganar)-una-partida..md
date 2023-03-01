@@ -1,4 +1,3 @@
-## Descripción de un ejemplo completo de cómo se podría jugar (y ganar) una partida.
 
 A continuación se mostrará paso a paso una partida de LA MAZMORRA DE JUAN.
 
