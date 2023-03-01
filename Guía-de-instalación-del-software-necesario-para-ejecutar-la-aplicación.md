@@ -1,4 +1,3 @@
-### Guía de instalación del software necesario para ejecutar la aplicación
 
 Para instalar el Visual Studio Code deberemos [descargarlo](https://code.visualstudio.com/download) y seguir los pasos intuitivos del instalador
 
