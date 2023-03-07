@@ -8,14 +8,14 @@
 
 En el menú tendremos dos opciones:
 
-* Salir, que permitirá salir en todo momento de la aplicación haciendo que se cierre perdiendo así el progreso.
+* Salir: permite salir en todo momento de la aplicación perdiendo así el progreso.
 
-* Ayuda, este arrojará una ventana emergente en la que se explicará de manera clara el funcionamiento del juego sobre todo a la hora de empezar a jugar
+* Ayuda: este mostrará una ventana emergente en la que se explicará el funcionamiento del juego
 
 ![image](https://user-images.githubusercontent.com/73192428/222204443-cb0f4a94-30ea-40ff-b1cb-27b8f1985d11.png)
  Ventana emergente de ayuda
 
-### Descripción de cómo comenzar y terminar el juego en cualquier momento
+### Comenzar y Terminar
 
 
 
