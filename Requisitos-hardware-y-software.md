@@ -1,7 +1,7 @@
 ### Software
 
-Los requisitos de Software son visual studio code ( para ejecutar la aplicación Python ) y anaconda ( para cargar todas las librerías necesarias para la aplicación )
+El requisito principal es anaconda ( para cargar Python y todas las librerías necesarias para la aplicación )
 
 ### Hardware
 
-Los requisitos de Hardware son cualquier hardware capaz de correr el visual studio code
+Los requisitos de Hardware son cualquier hardware con capacidades parecidas a Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz | 16,0 GB RAM
